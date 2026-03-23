@@ -1,0 +1,22 @@
+### Create Note
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+  "title": "GOAL",
+  "content": "Kurutin si kimpit"
+}
+
+### Get All Notes
+GET http://localhost:3000/notes
+
+### Update Note
+PUT http://localhost:3000/notes/1
+Content-Type: application/json
+
+{
+  "title": "Updated Note"
+}
+
+### Delete Note
+DELETE http://localhost:3000/notes/1
